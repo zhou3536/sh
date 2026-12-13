@@ -11,6 +11,10 @@ curl -fsSL https://sh.855655.xyz/cns.sh | bash
 curl -fsSL https://sh.855655.xyz/openlist.sh | bash
 ```
 重设密码`(cd /app/openlist && ./openlist admin set aa123456)`  
+### 安装 XB
+```
+curl -fsSL https://sh.855655.xyz/xb.sh | bash
+```
 ### 安装 Caddy
 ```
 curl -fsSL https://sh.855655.xyz/caddy.sh | bash
