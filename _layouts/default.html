@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ page.title | default: site.title }}</title>
+    <!-- 引入 GitHub 默认的主题样式，保证原汁原味 -->
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+</head>
+<body>
+    <div class="container-lg px-3 my-5 markdown-body">
+        <!-- 这里会渲染你的 README.md 内容 -->
+        {{ content }}
+    </div>
+
+    <!-- 自动给所有代码块添加复制按钮的脚本 -->
+    <script>
+    document.addEventListener('DOMContentLoaded', (event) => {
+        document.querySelectorAll('pre').forEach((block) => {
+            // 避免重复添加
+            if (block.querySelector('.copy-code-button')) return;
+
+            const button = document.createElement('button');
+            button.innerText = '复制';
+            button.className = 'copy-code-button';
+            
+            button.addEventListener('click', () => {
+                const code = block.querySelector('code') || block;
+                const text = code.innerText;
+                
+                navigator.clipboard.writeText(text).then(() => {
+                    button.innerText = '已复制！';
+                    setTimeout(() => { button.innerText = '复制'; }, 2000);
+                }).catch(err => {
+                    button.innerText = '复制失败';
+                });
+            });
+
+            block.style.position = 'relative';
+            block.appendChild(button);
+        });
+    });
+    </script>
+
+    <style>
+    /* 复制按钮样式美化 */
+    .copy-code-button {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        padding: 4px 8px;
+        font-size: 12px;
+        color: #57606a;
+        background-color: #f6f8fa;
+        border: 1px solid rgba(27, 31, 36, 0.15);
+        border-radius: 6px;
+        cursor: pointer;
+        box-shadow: 0 1px 0 rgba(27, 31, 36, 0.04);
+        transition: 0.2s;
+    }
+    .copy-code-button:hover {
+        background-color: #f3f4f6;
+        border-color: rgba(27, 31, 36, 0.35);
+    }
+    </style>
+</body>
+</html>
