@@ -1,29 +1,29 @@
 ### 安装 Nodejs
 ```
-curl -fsSL https://sh.855655.xyz/nodejs.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/nodejs.sh)
 ```
 ### 创建 Nodejs 服务
 ```
-curl -fsSL https://sh.855655.xyz/cns.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/cns.sh)
 ```
 ### 安装Openlist
 ```
-curl -fsSL https://sh.855655.xyz/openlist.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/openlist.sh)
 ```
 重设密码 `(cd /app/openlist && ./openlist admin set aa123456)`  
 ### 安装 XB
 ```
-curl -fsSL https://sh.855655.xyz/xb.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/xb.sh)
 ```
 ### 安装 Caddy
 ```
-curl -fsSL https://sh.855655.xyz/caddy.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/caddy.sh)
 ```
 ### 开启BBR加速
 ```
-curl -fsSL https://sh.855655.xyz/bbr.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/bbr.sh)
 ```
 ### ssh修改
 ```
-curl -fsSL https://sh.855655.xyz/ssh.sh | bash
+bash <(curl -fsSL https://sh.855655.xyz/ssh.sh)
 ```
