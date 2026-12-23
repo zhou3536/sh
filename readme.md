@@ -23,3 +23,7 @@ curl -fsSL https://sh.855655.xyz/caddy.sh | bash
 ```
 curl -fsSL https://sh.855655.xyz/bbr.sh | bash
 ```
+### ssh修改
+```
+curl -fsSL https://sh.855655.xyz/ssh.sh | bash
+```
