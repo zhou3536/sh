@@ -11,7 +11,7 @@ read -s -p "请输入新的 root 密码 (直接回车跳过): " new_pass
 echo "" # 换行
 
 if [ -z "$new_pass" ]; then
-  echo "未输入，过修改 root 密码。"
+  echo "未输入，跳过修改 root 密码。"
 else
   read -s -p "请再次输入新的 root 密码确认: " confirm_pass
   echo "" # 换行
